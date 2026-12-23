@@ -24,31 +24,31 @@ repository = "https://github.com/Restricted117/KSA-CompactHUD"
 bugtracker = "https://github.com/Restricted117/KSA-CompactHUD/issues"
 
 [compatibility]
-game_min = "2026.11.10.5801"
+game_min = "2026.11.16.5901"
 
 [loader]
 id = "StarMap"
 min = "0.5.4"
 
 [images.icon]
-url = "https://github.com/Restricted117/KSA-CompactHUD/blob/master/images/icon.jpg?raw=true"
-sha256 = "c6d5b34a5efa5328c834ad57135a283cf9799e40b3c932536138b6fc2631499a"
-width = 270
-height = 287
-size = 16848
+url = "https://github.com/Restricted117/KSA-CompactHUD/blob/master/images/icon.jpeg?raw=true"
+sha256 = "b19ec9e6094e6028c864b738a557dae4c134479d1175fac203f1d097bc8f79c9"
+width = 401
+height = 410
+size = 38034
 
 [[images.description]]
 id = "Horizontal"
-url = "https://github.com/Restricted117/KSA-CompactHUD/blob/master/images/horizontal.png?raw=true"
-sha256 = "d2bcba1ba2c22ad1000b8ea1eaf6a48adc850feff663c2f9dd03315438bae0e6"
-width = 1920
-height = 1008
-size = 946713
+url = "https://github.com/Restricted117/KSA-CompactHUD/blob/master/images/horizontal.jpg?raw=true"
+sha256 = "66d7b2c53b50ba29a49567280756b9e4e770da6481f8366a2bebca3b0f013c52"
+width = 1428
+height = 1466
+size = 192645
 
 [[images.description]]
 id = "Vertical"
-url = "https://github.com/Restricted117/KSA-CompactHUD/blob/master/images/vertical.png?raw=true"
-sha256 = "9b3f395ee22271fb5a2ee9a3271496a82e0bcab6e045bfb516ba4ac20bc2f05e"
-width = 1920
-height = 1008
-size = 439833
+url = "https://github.com/Restricted117/KSA-CompactHUD/blob/master/images/vertical.jpg?raw=true"
+sha256 = "02d54718abb9d1344af9c6d13702536cc8ba11a2d50f50c12d58f0484cc97bb1"
+width = 1224
+height = 1528
+size = 202774
